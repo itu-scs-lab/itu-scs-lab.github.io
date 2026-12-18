@@ -14,6 +14,7 @@ selected_papers: true
 social: false
 ---
 
+### Control • Safety • Reliability
 **From control theory to safety-critical implementation.**
 
 The Safety-Critical Systems Laboratory (SCS Lab) develops advanced methods in control, autonomy, safety, reliability, and high-integrity software for complex dynamical systems. Our research bridges rigorous theoretical foundations with real-time implementation, addressing constrained operation, uncertainty, faults, computational limitations, and verification challenges in safety-critical systems. By integrating control theory, system-level safety, and dependable embedded software, we aim to develop solutions that are robust, predictable, and suitable for deployment in demanding real-world applications.
@@ -21,10 +22,10 @@ The Safety-Critical Systems Laboratory (SCS Lab) develops advanced methods in co
 <!-- HERO BUTONLARI -->
 <div class="about-cta-group">
   <a href="{{ '/projects/' | relative_url }}" class="hero-btn hero-btn-primary">
-    Explore Projects
+    <i class="fa-solid fa-diagram-project"></i> Explore Projects
   </a>
   <a href="{{ '/team/' | relative_url }}" class="hero-btn hero-btn-secondary">
-    Meet the Team
+    <i class="fa-solid fa-users"></i> Meet the Team
   </a>
 </div>
 
@@ -32,18 +33,19 @@ The Safety-Critical Systems Laboratory (SCS Lab) develops advanced methods in co
 {% assign recent_news = site.news | sort: "date" | reverse %}
 {% if recent_news.size > 0 %}
 <div class="lab-news-card my-3">
-  <div class="news-badge">Latest news</div>
+  <div class="news-badge"><i class="fa-solid fa-bullhorn me-1"></i> Latest News</div>
   <div class="news-list-container">
     <ul class="news-list">
       {% for item in recent_news limit: 3 %}
       <li class="news-item">
-        <span class="news-date">{{ item.date | date: "%b %Y" }}</span>
+        <span class="news-date">{{ item.date | date: "%b %Y" }}:</span>
         <span class="news-text">
           {% if item.inline %}
             {{ item.content | remove: '<p>' | remove: '</p>' | strip }}
           {% else %}
             <a href="{% if item.redirect %}{{ item.redirect }}{% else %}{{ item.url | relative_url }}{% endif %}" class="news-link"{% if item.redirect %} target="_blank"{% endif %}>
-              {{ item.title }} &rarr;
+              {{ item.title }}
+              <i class="fa-solid fa-arrow-right ms-1" style="font-size: 0.7rem;"></i>
             </a>
           {% endif %}
         </span>
@@ -68,7 +70,6 @@ The Safety-Critical Systems Laboratory (SCS Lab) develops advanced methods in co
   <div class="research-focus-grid">
 
     <!-- Pillar 1 -->
-
   <div class="focus-card">
       <div class="focus-number">01</div>
       <div class="focus-accent"></div>
@@ -82,7 +83,6 @@ The Safety-Critical Systems Laboratory (SCS Lab) develops advanced methods in co
     </div>
 
     <!-- Pillar 2 -->
-
   <div class="focus-card">
       <div class="focus-number">02</div>
       <div class="focus-accent"></div>
@@ -96,7 +96,6 @@ The Safety-Critical Systems Laboratory (SCS Lab) develops advanced methods in co
     </div>
 
     <!-- Pillar 3 -->
-
   <div class="focus-card">
       <div class="focus-number">03</div>
       <div class="focus-accent"></div>
@@ -111,6 +110,7 @@ The Safety-Critical Systems Laboratory (SCS Lab) develops advanced methods in co
 
   </div>
 
+
 <div class="research-pillars-link">
   <a href="{{ '/research/' | relative_url }}">
     Explore Research
@@ -123,14 +123,30 @@ The Safety-Critical Systems Laboratory (SCS Lab) develops advanced methods in co
 <!-- 2. APPLICATION DOMAINS HIERARCHY -->
 <h2 class="about-section-heading">Application Domains</h2>
 
-<ul class="domains-index">
-  <li>Aerospace & Flight Systems</li>
-  <li>Automotive & ADAS</li>
-  <li>Rail & Guided Transit</li>
-  <li>Robotics & Mechatronics</li>
-  <li>Energy & Process Systems</li>
-</ul>
-
+<div class="domains-showcase-section">
+  <div class="domains-cards-grid">
+    <div class="domain-interactive-card">
+      <div class="domain-icon-box"><i class="fa-solid fa-plane-up"></i></div>
+      <div class="domain-card-name">Aerospace & Flight Systems</div>
+    </div>
+    <div class="domain-interactive-card">
+      <div class="domain-icon-box"><i class="fa-solid fa-car"></i></div>
+      <div class="domain-card-name">Automotive & ADAS</div>
+    </div>
+    <div class="domain-interactive-card">
+      <div class="domain-icon-box"><i class="fa-solid fa-train"></i></div>
+      <div class="domain-card-name">Rail & Guided Transit</div>
+    </div>
+    <div class="domain-interactive-card">
+      <div class="domain-icon-box"><i class="fa-solid fa-robot"></i></div>
+      <div class="domain-card-name">Robotics & Mechatronics</div>
+    </div>
+    <div class="domain-interactive-card">
+      <div class="domain-icon-box"><i class="fa-solid fa-bolt"></i></div>
+      <div class="domain-card-name">Energy & Process Systems</div>
+    </div>
+  </div>
+</div>
 <!-- 3. AKILLI SEÇİLİ YAYINLAR ROZET MOTORU -->
 <script>
   document.addEventListener("DOMContentLoaded", function() {
