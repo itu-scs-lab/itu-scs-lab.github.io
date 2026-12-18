@@ -4,6 +4,37 @@
 
 // Typography
 
+body {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+
+// Content starts below the fixed navbar
+body.fixed-top-nav {
+  padding-top: 75px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+a {
+  color: var(--global-accent);
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  color: var(--global-accent-strong);
+}
+
 p,
 h1,
 h2,
@@ -247,7 +278,8 @@ ul.task-list input[type="checkbox"] {
   box-shadow: none;
   border-bottom: 1px solid var(--global-divider-color);
   background-color: var(--global-bg-color);
-  opacity: 0.95;
+  opacity: 1;
+  z-index: 1030;
 }
 
 .navbar .dropdown-menu {
@@ -289,6 +321,10 @@ ul.task-list input[type="checkbox"] {
 
   .navbar-nav .nav-item .nav-link {
     color: var(--global-text-color);
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    font-weight: 400;
+    letter-spacing: 0.01em;
 
     &:hover {
       color: var(--global-hover-color);
@@ -297,8 +333,8 @@ ul.task-list input[type="checkbox"] {
 
   .navbar-nav .nav-item.active > .nav-link {
     background-color: inherit;
-    font-weight: bolder;
-    color: var(--global-theme-color);
+    font-weight: 500;
+    color: var(--global-accent);
 
     &:hover {
       color: var(--global-hover-color);
