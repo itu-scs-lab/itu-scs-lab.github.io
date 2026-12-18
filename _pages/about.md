@@ -68,6 +68,7 @@ The Safety-Critical Systems Laboratory (SCS Lab) develops advanced methods in co
   <div class="research-focus-grid">
 
     <!-- Pillar 1 -->
+
   <div class="focus-card">
       <div class="focus-number">01</div>
       <div class="focus-accent"></div>
@@ -81,6 +82,7 @@ The Safety-Critical Systems Laboratory (SCS Lab) develops advanced methods in co
     </div>
 
     <!-- Pillar 2 -->
+
   <div class="focus-card">
       <div class="focus-number">02</div>
       <div class="focus-accent"></div>
@@ -94,6 +96,7 @@ The Safety-Critical Systems Laboratory (SCS Lab) develops advanced methods in co
     </div>
 
     <!-- Pillar 3 -->
+
   <div class="focus-card">
       <div class="focus-number">03</div>
       <div class="focus-accent"></div>
@@ -107,7 +110,6 @@ The Safety-Critical Systems Laboratory (SCS Lab) develops advanced methods in co
     </div>
 
   </div>
-
 
 <div class="research-pillars-link">
   <a href="{{ '/research/' | relative_url }}">

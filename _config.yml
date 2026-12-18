@@ -5,8 +5,8 @@
 title: ITU SCS Lab
 first_name: ITU SCS
 last_name: Lab
-middle_name: ''
-email: info@scs-lab.itu.edu.tr  # Lab e-posta adresiniz
+middle_name: ""
+email: info@scs-lab.itu.edu.tr # Lab e-posta adresiniz
 description: Safety-Critical Systems Laboratory at Istanbul Technical University.
 
 keywords: control, safety, critical systems, control systems # add your own keywords or leave empty
